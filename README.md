@@ -23,10 +23,11 @@ Imports games from Chess.com, with optional Lichess support, and analyzes them w
 - Tracking changes in recurring mistake types over time
 - Configurable analysis depth and synchronization schedule
 
-**Technologies:** Python · Stockfish · PostgreSQL · Docker · Railway  
-**Stage:** Evolving application. Mistake classification uses rules and provides approximate assessments.
+**Technologies:** Python · FastAPI · Stockfish · PostgreSQL · Docker · Railway  
+**Quality:** Unit and integration tests run in CI; Stockfish and the Chess.com/Lichess APIs are faked, so tests need no network. The public demo runs in a read-only mode.  
+**Stage:** In daily use on my own games. Mistake classification uses rules and provides approximate assessments.
 
-[Explore the source code](https://github.com/tekin-alperen/chess-coach)
+[Live demo](https://chess-coach-production-6768fc09.up.railway.app/) · [Source code](https://github.com/tekin-alperen/chess-coach)
 
 ### Happy Pad
 **A mobile-first companion for in-person collectible trading.**
