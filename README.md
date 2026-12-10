@@ -24,7 +24,7 @@ Imports games from Chess.com, with optional Lichess support, and analyzes them w
 - Configurable analysis depth and synchronization schedule
 
 **Technologies:** Python · FastAPI · Stockfish · PostgreSQL · Docker · Railway  
-**Quality:** 73 unit tests in CI; the engine and the Chess.com/Lichess APIs are faked, so tests need no network  
+**Quality:** Unit and integration tests run in CI; Stockfish and the Chess.com/Lichess APIs are faked, so tests need no network. The public demo runs in a read-only mode.  
 **Stage:** In daily use on my own games. Mistake classification uses rules and provides approximate assessments.
 
 [Live demo](https://chess-coach-production-6768fc09.up.railway.app/) · [Source code](https://github.com/tekin-alperen/chess-coach)
