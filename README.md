@@ -1,10 +1,15 @@
 # Alperen Tekin
 
-### Turning ideas into working products with AI-assisted development
+### QA Engineer / SDET · ~5 years in test automation · Based in the US
 
-I build web applications, automation tools, and product prototypes. I use AI tools to research ideas, accelerate development, and evaluate different approaches.
+AI now writes much of the code. Knowing whether that code actually works is the part that still needs an engineer, and that is the work I have done for about five years: UI and API test automation, test design, and finding the cases a happy-path demo misses.
 
-I bring my test automation background to product development: clarifying user journeys, considering edge cases, and checking application behavior are part of how I build.
+I also build my own products end to end. That keeps my engineering skills current, and it means I test software the way its builders and users experience it, not only from the outside.
+
+**Open to QA Engineer and SDET roles.**
+
+**Testing:** Java · Selenium WebDriver · REST Assured · TestNG · JUnit  
+**Building:** Python · React · PostgreSQL · Docker
 
 ## Recent projects
 
